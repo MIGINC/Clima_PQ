@@ -1,0 +1,161 @@
+{
+  "staging-1k8-0102": {
+    "title": "1K8 907 044 J: blower bar staging (Inszenierung) at each ignition on",
+    "part": "1K8 907 044 J, SW 0102",
+    "status": "emulator only",
+    "suffix": "STAGING",
+    "doc": "docs/staging-recipes.md",
+    "flash_id": "FL_1K8907044J0102",
+    "blocks": {
+      "DB_3": {
+        "in": "e94dc94190c3df4a321f67196669042e4c909e25a29507c2c8390a334d27fc54",
+        "out": "37961657f1bc3cba47753219e9df621618550868dcfb3f254eae5915988859f2",
+        "ips": "recipes/staging-1k8-0102/DB_3.ips"
+      }
+    },
+    "untested": true
+  },
+  "staging-3aa-0102": {
+    "title": "3AA 907 044: blower bar staging (Inszenierung) at each ignition on",
+    "part": "3AA 907 044, SW 0102",
+    "status": "emulator only",
+    "suffix": "STAGING",
+    "doc": "docs/staging-recipes.md",
+    "flash_id": "FL_3AA9070440102",
+    "blocks": {
+      "DB_3": {
+        "in": "a3f870f51e59f509e017e0241150af187b48c805ba02fcd64e6ca48c94b876c9",
+        "out": "cf6d92aacc4992cbc73dcc61fbd2b13167b4122264b6d3588f1ac13049bbaa60",
+        "ips": "recipes/staging-3aa-0102/DB_3.ips"
+      }
+    },
+    "untested": true
+  },
+  "staging-3aa-0303": {
+    "title": "3AA 907 044: blower bar staging (Inszenierung) at each ignition on",
+    "part": "3AA 907 044, SW 0303",
+    "status": "emulator only",
+    "suffix": "STAGING",
+    "doc": "docs/staging-recipes.md",
+    "flash_id": "FL_3AA9070440303",
+    "blocks": {
+      "DB_3": {
+        "in": "d47f52c4a3a717af18c04ecd0e544bad64cf4e30d057f5d2402df2ee0e69da39",
+        "out": "a34e13843d29ad5cd8a4b9b304ec79f7ba0729344acc4d9da45370026657f3bd",
+        "ips": "recipes/staging-3aa-0303/DB_3.ips"
+      }
+    },
+    "untested": true
+  },
+  "staging-3aa-0404": {
+    "title": "3AA 907 044: blower bar staging (Inszenierung) at each ignition on",
+    "part": "3AA 907 044, SW 0404",
+    "status": "emulator only",
+    "suffix": "STAGING",
+    "doc": "docs/staging-recipes.md",
+    "flash_id": "FL_3AA9070440404",
+    "blocks": {
+      "DB_3": {
+        "in": "d609b8fd495a39cc9cfb7a80d4d7f970a5ebd3c78d94191365a1b232ac329c1f",
+        "out": "4d713916d0d9c67bd708f8543b12744672fac62d0128d565d44f76418482da4d",
+        "ips": "recipes/staging-3aa-0404/DB_3.ips"
+      }
+    },
+    "untested": true
+  },
+  "staging-5c0-0203": {
+    "title": "5C0 907 044: blower bar staging (Inszenierung) at each ignition on",
+    "part": "5C0 907 044, SW 0203",
+    "status": "emulator only",
+    "suffix": "STAGING",
+    "doc": "docs/staging-recipes.md",
+    "flash_id": "FL_5C09070440203",
+    "blocks": {
+      "DB_3": {
+        "in": "faba68ee801feec1041ddbcd8547c29e1d9f4e1b5a349d5f515e0ea8ee6cf2f1",
+        "out": "8eaa7d8d9791ebda078e665051f5da140de1822dedcdd488cccfbbdd32cdcf52",
+        "ips": "recipes/staging-5c0-0203/DB_3.ips"
+      }
+    },
+    "untested": true
+  },
+  "staging-5c0-0305": {
+    "title": "5C0 907 044: blower bar staging (Inszenierung) at each ignition on",
+    "part": "5C0 907 044, SW 0305",
+    "status": "emulator only",
+    "suffix": "STAGING",
+    "doc": "docs/staging-recipes.md",
+    "flash_id": "FL_5C09070440305",
+    "blocks": {
+      "DB_3": {
+        "in": "585fba2ea550ec83539eedcb345410df4e534d0e7c1edc8d21755844f121ecf1",
+        "out": "c5be59d4153e9def97c67a024bd9444eb4cec2d7ac08d75c06594902803d98cd",
+        "ips": "recipes/staging-5c0-0305/DB_3.ips"
+      }
+    },
+    "untested": true
+  },
+  "staging-5c0-0505": {
+    "title": "5C0 907 044: blower bar staging (Inszenierung) at each ignition on",
+    "part": "5C0 907 044, SW 0505",
+    "status": "emulator only",
+    "suffix": "STAGING",
+    "doc": "docs/staging-recipes.md",
+    "flash_id": "FL_5C09070440505",
+    "blocks": {
+      "DB_3": {
+        "in": "ef0bd895201d4422a8a1fe89d1e56976d428d9bdc048e2edf17f79d64a5374f0",
+        "out": "9eb6307566da76fdf20927eb600682714061bb34a7b1d9b53f779fa763c4f03d",
+        "ips": "recipes/staging-5c0-0505/DB_3.ips"
+      }
+    },
+    "untested": true
+  },
+  "staging-7e0-0614": {
+    "title": "7E0 907 040: blower bar staging (Inszenierung) at each ignition on",
+    "part": "7E0 907 040, SW 0614 (T5, 3-zone)",
+    "status": "car (T5)",
+    "suffix": "STAGING",
+    "doc": "docs/staging-recipes.md",
+    "flash_id": "FL_7E09070400614",
+    "blocks": {
+      "DB_3": {
+        "in": "284b1bfec8992d41577051268231879fe57c69c9f837557868f393b01d06acd8",
+        "out": "6cc93c393010c69bbc1457a450a9e506a48d9a7b078476894f9011d8db048b38",
+        "ips": "recipes/staging-7e0-0614/DB_3.ips"
+      }
+    }
+  },
+  "staging-7n0-0202": {
+    "title": "7N0 907 044: blower bar staging (Inszenierung) at each ignition on",
+    "part": "7N0 907 044, SW 0202",
+    "status": "emulator only",
+    "suffix": "STAGING",
+    "doc": "docs/staging-recipes.md",
+    "flash_id": "FL_7N09070440202",
+    "blocks": {
+      "DB_3": {
+        "in": "4bc2d0c8bcec154f464a6a00f647adec7ee04aa87b4a4a023e032ee33ef939e0",
+        "out": "f47441a2c9b3e34493956f1089facb01af709865f5cba00f43dd51ba49639515",
+        "ips": "recipes/staging-7n0-0202/DB_3.ips"
+      }
+    },
+    "untested": true
+  },
+  "staging-7n0-0303": {
+    "title": "7N0 907 044: blower bar staging (Inszenierung) at each ignition on",
+    "part": "7N0 907 044, SW 0303",
+    "status": "emulator only",
+    "suffix": "STAGING",
+    "doc": "docs/staging-recipes.md",
+    "flash_id": "FL_7N09070440303",
+    "blocks": {
+      "DB_3": {
+        "in": "203840e8f573b43d657dc8f7e10f04884f2b0288178481f98b96850c6501e11b",
+        "out": "18fd9c665bb51588b5873b71c29efe9daebbc1a6ed50e9d183e1ee1d0f0dfcbf",
+        "ips": "recipes/staging-7n0-0303/DB_3.ips"
+      }
+    },
+    "untested": true
+  }
+}
