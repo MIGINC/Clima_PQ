@@ -117,6 +117,11 @@ this, you must correct the block CRC32 in the ODX yourself.
 - Other software versions. Each version needs its own recipe.
 - The older panel family (5K0 and 3T0 907 044). It has no staging code.
 
+## Hardware
+
+[`hardware/pogo-adapter/`](hardware/pogo-adapter/): a 3D-printed pogo-pin adapter for the 2×5 programming header on
+the back of the `907 044` panel. Print files, STEP, parts list and pinout. You do not open the panel.
+
 ## Disclaimer
 
 These patches are research. There is no warranty, and you flash at your own risk. A defective flash can make the
